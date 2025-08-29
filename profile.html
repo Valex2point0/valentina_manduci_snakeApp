@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake – My Profile</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/profile.css">
+  <script src="assets/js/profile.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="assets/img/snake.png" alt="Snake Logo" class="logo">
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="profile.html">My Profile</a>
+      <a href="snake.html">Game</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profile-card">
+      <h2>Your account</h2>
+
+      <p id="profileMessage" class="message" aria-live="polite">Loading…</p>
+      <p id="bestScore" class="message best">Best score: 0</p>
+
+      <div class="profile-actions">
+        <button id="logoutButton" class="btn">Logout</button>
+      </div>
+
+      <h3>Your Boost of the Day</h3>
+      <p id="quote" class="quote-box" aria-live="polite">Loading…</p>
+      <button id="reloadQuote" class="btn">Load a new quote</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-center">
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <div class="footer-right">© Vale 2025 Snake App</div>
+  </footer>
+</body>
+</html>

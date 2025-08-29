@@ -1,0 +1,32 @@
+.profile-card {
+  width: 760px;
+  max-width: calc(100% - 48px);
+  background: rgb(255, 255, 255);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 28px;
+  text-align: center;
+}
+.profile-card h2 { font-size: 24px; margin-bottom: 12px; }
+.profile-card h3 { font-size: 18px; margin: 16px 0 8px; }
+
+/* Messaggi e azioni */
+#profileMessage { margin: 12px 0; }
+#bestScore { margin: 4px 0 16px; }
+.profile-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+
+.quote-box {
+  background: rgb(248, 248, 248);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0 16px;
+  font-style: italic;
+  color: rgb(60, 20, 60);
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .profile-card { width: 100%; max-width: none; padding: 20px; }
+  .profile-card h2 { font-size: 20px; }
+  .profile-card h3 { font-size: 16px; }
+}

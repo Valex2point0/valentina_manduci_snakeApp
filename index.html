@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake – Home</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="stylesheet" href="assets/css/common.css">
+</head>
+<body>
+  <header>
+    <img src="assets/img/snake.png" alt="Snake Logo" class="logo">
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="profile.html">My Profile</a>
+      <a href="snake.html">Game</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome to a venomous adventure 🐍</h2>
+      
+      <img src="assets/img/snake.png" alt="Illustrazione del gioco Snake" class="home-image">
+
+      <h3>Ready for the challenge?</h3>
+      <p>Snake isn't just a game; it's a test of strategy and reflexes. Control your snake, collect the food, and watch your body grow longer and longer. But be careful—one wrong move and it's game over! Can you top the leaderboard?</p>
+
+      <h3>Key Features</h3>
+      <ul class="features-list">
+        <li>🔐 <strong>User Authentication:</strong> Create an account or log in to save your progress.</li>
+        <li>🏆 <strong>High Score Tracking:</strong> Your best score is automatically saved and displayed on your profile.</li>
+        <li>🎮 <strong>Responsive Gameplay:</strong> Play seamlessly on both desktop and mobile devices.</li>
+      </ul>
+
+      <p id="auth-prompt"></p>
+      
+      <div id="auth-buttons"></div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <div>© Vale 2025 Snake App</div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Controlla se l'utente è loggato tramite localStorage
+      const user = localStorage.getItem('user');
+      const authPrompt = document.getElementById('auth-prompt');
+      const authButtons = document.getElementById('auth-buttons');
+
+      // Se l'utente è loggato, modifica i pulsanti e aggiorna il testo
+      if (user) {
+        authPrompt.textContent = 'You are logged in. Ready to play?';
+        authButtons.innerHTML = '<a class="btn" href="snake.html">Play Game</a>';
+      } else {
+        authPrompt.textContent = 'Login or Sign Up to start the game.';
+        authButtons.innerHTML = `
+          <a class="btn" href="login.html">Login</a>
+          <a class="btn" href="register.html">Register</a>
+        `;
+      }
+    });
+  </script>
+</body>
+</html>
+

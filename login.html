@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake – Login</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/login.css">
+  <script src="assets/js/auth.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="assets/img/snake.png" alt="Snake Logo" class="logo">
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="profile.html">My Profile</a>
+      <a href="snake.html">Game</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="login-card">
+      <h2>Login</h2>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" name="email" type="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPass">Password (min 6 chars)</label>
+          <input id="loginPass" name="password" type="password" minlength="6" required>
+        </div>
+
+        <p id="loginMsg" class="message" aria-live="polite"></p>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <p class="helper">No account yet? <a href="register.html">Create one</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-center"><a href="privacy.html">Privacy Policy</a></div>
+    <div class="footer-right">© Vale 2025 Snake App</div>
+  </footer>
+</body>
+</html>

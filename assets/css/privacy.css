@@ -1,0 +1,19 @@
+.privacy-card {
+  width: 760px;
+  max-width: calc(100% - 48px);
+  background: rgb(255, 255, 255);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 28px;
+  color: rgb(60, 20, 60);
+  text-align: left;
+}
+.privacy-card h1 { font-size: 24px; margin-bottom: 12px; text-align: center; }
+.privacy-card p  { font-size: 16px; line-height: 1.5; }
+
+/* Mobile */
+@media (max-width: 700px) {
+  .privacy-card { width: 100%; max-width: none; padding: 20px; }
+  .privacy-card h1 { font-size: 20px; }
+  .privacy-card p  { font-size: 14px; }
+}

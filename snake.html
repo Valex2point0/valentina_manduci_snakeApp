@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake – Game</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/snake.css">
+  <script src="assets/js/snake.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="assets/img/snake.png" alt="Snake Logo" class="logo">
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="profile.html">My Profile</a>
+      <a href="snake.html">Game</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="game-card">
+      <h2>Use arrow keys or tap the board 🐍</h2>
+
+      <div class="game-wrap">
+        <canvas id="board" width="400" height="400"></canvas>
+
+        <p class="message" id="status">
+          Score: <span id="score">0</span>
+        </p>
+
+        <button id="restart" class="btn">Restart</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-center"><a href="privacy.html">Privacy Policy</a></div>
+    <div class="footer-right">© Vale 2025 Snake App</div>
+  </footer>
+</body>
+</html>
