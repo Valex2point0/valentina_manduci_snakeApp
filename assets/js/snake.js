@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-  // === Inizializzazione e controllo utente ===
+  //Inizializzazione e controllo utente
   // Controlla se l'utente è loggato. Se non lo è, reindirizza alla pagina di avviso.
   const userText = localStorage.getItem('user');
   if (!userText) {
@@ -7,18 +7,14 @@ document.addEventListener('DOMContentLoaded', function() {
     return;
   }
 
-
-  
-  // === Riferimenti agli elementi del DOM ===
+  //Riferimenti agli elementi del DOM
   const canvas = document.getElementById('board');
   const ctx = canvas.getContext('2d');
   const scoreEl = document.getElementById('score');
   const statusEl = document.getElementById('status');
   const restartBtn = document.getElementById('restart');
 
-
-
-  // === Variabili di stato del gioco ===
+  // Variabili di stato del gioco
   const cell = 20; // Dimensione di una singola cella della griglia in pixel
   let cells;      // Numero di celle per lato della griglia (calcolato in base alla dimensione del canvas)
   let snake;      // Array di oggetti che rappresenta il corpo del serpente
@@ -34,8 +30,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 
-  // === Funzioni principali del gioco ===
-
+  //Funzioni principali del gioco
   // Adatta la dimensione del canvas in base alla larghezza della finestra.
   function sizeCanvasForDevice() {
     let width, height;
@@ -152,9 +147,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
 
-
-  // === Gestione degli eventi di input ===
-
+  //Gestione degli eventi di input
   // Controlli da tastiera.
   window.addEventListener('keydown', function(event) {
     const k = event.key;
@@ -197,8 +190,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   
 
-  // === Avvio e gestione eventi generali ===
-
+  //Avvio e gestione eventi generali
   // Gestione del pulsante di riavvio.
   if (restartBtn) {
     restartBtn.addEventListener('click', reset);

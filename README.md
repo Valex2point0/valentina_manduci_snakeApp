@@ -1,94 +1,74 @@
-# Snake Game -- Final Project
+# Snake App -- Web Developement Final Project
 
-## Tema progetto
+Ho sviluppato questo progetto per l'esame finale di Web Development.  
+L’obiettivo era realizzare un’applicazione web interattiva utilizzando **HTML, CSS e JavaScript**, con particolare attenzione a DOM manipulation, gestione dello stato utente e responsive design.
 
-È stato implementato il classico gioco **Snake**, in cui il giocatore
-controlla un serpente che cresce mangiando cibo, evitando collisioni con
-i bordi e con se stesso.
-
-L'accesso al gioco è possibile **solo dopo essersi registrati o
-loggati**.
-
-------------------------------------------------------------------------
+---
 
 ## Requisiti
 
 -   Connessione internet (per il caricamento delle citazioni tramite
     Fetch API).\
--   Browser moderno con supporto a **JavaScript** e **LocalStorage**.\
+-   Browser moderno con supporto a **JavaScript** e **LocalStorage**.
 -   Visual Studio Code con estensione **Live Server** per eseguire il
     progetto in locale.
 
-------------------------------------------------------------------------
+---    
 
-## Funzionalità implementate
+## Panoramica del progetto
 
-### Home (index.html)
+Il tema che ho scelto è il **gioco Snake**, accompagnato da un sistema di **login simulato** e da una pagina profilo per l’utente.  
 
--   Sfondo rosa e messaggio di benvenuto.\
--   Due bottoni: **Login** e **Register**.\
--   Accesso al gioco consentito solo dopo autenticazione.\
--   Footer con **Privacy Policy** e © Vale 2025 Snake App.
+---
 
-### Login (login.html)
+## Struttura e pagine
 
--   Form di login con validazione base (email con `@` e password di
-    almeno 6 caratteri).\
--   In caso di successo, i dati vengono salvati in **localStorage**.
+L’applicazione è composta da più pagine, tutte collegate tramite un menu di navigazione:
 
-### Registrazione (register.html)
+- **index.html** → home page con introduzione al progetto e pulsanti principali.  
+- **login.html** → form di login con validazione e messaggi di errore/successo.  
+- **register.html** → form di registrazione con validazione (email, password, conferma).  
+- **profile.html** → pagina profilo utente, con visualizzazione del punteggio migliore e frasi recuperate da un’API esterna.  
+- **snake.html** → gioco Snake vero e proprio, con gestione dinamica del punteggio.  
+- **privacy.html** → pagina informativa.  
+- **not-logged.html** → schermata che appare se si accede direttamente al gioco senza aver effettuat la login.
 
--   Creazione di un nuovo account.\
--   Controlli: email valida, password di almeno 6 caratteri, conferma
-    password uguale.\
--   Salvataggio stato di registrazione in **localStorage**.
+---
 
-### Profilo (profile.html)
+## Funzionalità principali
 
--   Mostra il messaggio di benvenuto con l'email dell'utente.\
--   Mostra il **miglior punteggio** raggiunto nel gioco (salvato in
-    localStorage).\
--   Bottone di **Logout** che rimuove l'utente da localStorage e riporta
-    alla home.
+- **Fake login system**: il login e la registrazione sono simulati usando `localStorage`.  
+  L’interfaccia cambia in base allo stato (utente loggato/non loggato).  
+- **Form validation**: i form controllano che i dati inseriti siano validi e mostrano messaggi di errore o conferma.  
+- **DOM manipulation**: i messaggi e lo stato dei pulsanti vengono aggiornati dinamicamente con JavaScript.  
+- **Gioco Snake**: implementato in canvas con gestione di punteggio corrente e punteggio massimo salvato localmente, dentro My Profile.
+- **Fetch API**: nella pagina profilo viene mostrata una citazione casuale prelevata da un servizio esterno (Advice Slip API).  
+- **Responsive design**: grazie a Flexbox e media queries, il layout si adatta a tablet e smartphone.  
+- **Feedback visivo**: messaggi di errore, successo e stati diversi per guidare l’utente.  
 
-### Gioco (snake.html)
+---
 
--   Implementazione del classico Snake.\
--   Movimento con i tasti freccia.\
--   Ogni cibo aumenta la lunghezza del serpente e incrementa il
-    punteggio.\
--   Alla collisione il gioco termina e viene salvato il punteggio
-    (ultimo e migliore).\
--   Pulsante **Restart** per ricominciare.\
--   Canvas adattato ai dispositivi mobili (responsive).
+## Linguaggi utilizzati
 
-### Not Logged (not-logged.html)
+- **HTML5** con struttura semantica.  
+- **CSS3** con Flexbox, media queries e uno schema colori coerente.  
+- **JavaScript** per DOM manipulation, validazioni, login simulato, gestione del gioco e Fetch API.  
 
--   Pagina che appare se si prova ad accedere al gioco senza login.\
--   Messaggio: "Devi essere loggato per iniziare a giocare".\
--   Redirect automatico alla home.
+---
 
-### Privacy Policy (privacy.html)
+## Extra
 
--   Pagina con stesso stile della home.\
--   Contiene un titolo e un testo informativo.
+- Aggiunte alcune animazioni semplici su pulsanti e interazioni.  
+- Accessibilità migliorata grazie all’uso di `aria-live` nei messaggi.  
+- Palette di colori coerente e interfaccia pulita per un utilizzo semplice.
 
-------------------------------------------------------------------------
+---
 
-## Gestione sessione utente
+## Come eseguire
 
-La sessione è simulata con **LocalStorage**:\
-- Alla registrazione e login, viene salvato l'utente.\
-- Se non loggato, l'utente non può accedere al gioco.\
-- I punteggi vengono salvati in localStorage (`lastScore` e
-`bestScore`).
+Per provare il progetto è sufficiente:
 
-------------------------------------------------------------------------
-
-## API esterne
-
--   **Advice Slip API**\
-    Usata per mostrare una citazione motivazionale nella pagina
-    *Profile*.\
-    Ogni volta che si aggiorna, viene mostrata una frase diversa.
-# WebDev-FinalProject
+1. Scaricare la cartella e aprire `index.html` in un browser moderno.  
+2. Registrare un utente tramite la pagina **Register**.  
+3. Effettuare il login con le stesse credenziali.  
+4. Accedere alla pagina **Profile** e al **gioco Snake**.  
